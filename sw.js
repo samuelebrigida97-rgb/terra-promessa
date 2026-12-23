@@ -1,5 +1,5 @@
 // Salva il gioco sul telefono: dopo la prima apertura funziona anche senza internet.
-const V='terra-promessa-20261222232523';
+const V='terra-promessa-20261223162910';
 const FILE=[
  "./",
  "storie.js",
